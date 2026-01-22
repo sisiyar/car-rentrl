@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeDrive | Premium Car Rental</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">Luxe<span>Drive</span></a>
+            <div class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#fleet">Fleet</a>
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+            </div>
+            <a href="#fleet" class="btn btn-primary">Book Now</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg"></div>
+            <div class="container hero-content">
+                <h1>Experience the <span class="gradient-text">Extraordinary</span></h1>
+                <p>Premium car rental service for those who demand the best.</p>
+
+                <div class="search-box">
+                    <div class="input-group">
+                        <label>Pick-up Location</label>
+                        <input type="text" placeholder="City, Airport, or Address">
+                    </div>
+                    <div class="input-group">
+                        <label>Pick-up Date</label>
+                        <input type="date">
+                    </div>
+                    <div class="input-group">
+                        <label>Return Date</label>
+                        <input type="date">
+                    </div>
+                    <button class="btn btn-primary search-btn">Find Car</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fleet Section -->
+        <section id="fleet" class="fleet section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our <span class="gradient-text">Premium Fleet</span></h2>
+                    <div class="filters">
+                        <button class="filter-btn active" data-type="all">All</button>
+                        <button class="filter-btn" data-type="sport">Sport</button>
+                        <button class="filter-btn" data-type="luxury">Luxury</button>
+                        <button class="filter-btn" data-type="suv">SUV</button>
+                    </div>
+                </div>
+
+                <div class="fleet-grid" id="fleet-grid">
+                    <!-- Cars rendered via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section services-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Premium <span class="gradient-text">Services</span></h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="icon-box">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3>Chauffeur Service</h3>
+                        <p>Relax and let our professional chauffeurs take you where you need to go in style.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-box">
+                            <i class="fas fa-plane"></i>
+                        </div>
+                        <h3>Airport Transfer</h3>
+                        <p>Seamless pickups and drop-offs to ensure your journey starts and ends perfectly.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-box">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <h3>Wedding Events</h3>
+                        <p>Make your special day unforgettable with our exclusive fleet of luxury vehicles.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>About <span class="gradient-text">LuxeDrive</span></h2>
+                        <p>At LuxeDrive, we believe that the journey is just as important as the destination.
+                            Established in 2023, we have curated the world's most exclusive fleet of high-end vehicles.
+                        </p>
+                        <p>Our mission is to provide an unparalleled driving experience for those who appreciate
+                            engineering excellence and sophisticated design.</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>50+</h3>
+                            <p>Luxury Cars</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>1000+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>24/7</h3>
+                            <p>Support</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">Luxe<span>Drive</span></div>
+                    <p>&copy; 2026 LuxeDrive. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Booking Modal -->
+    <div class="modal-backdrop" id="booking-modal">
+        <div class="modal">
+            <button class="close-modal">&times;</button>
+            <div class="modal-content">
+                <div class="modal-img">
+                    <img src="" alt="Selected Car" id="modal-car-img">
+                </div>
+                <div class="modal-form-container">
+                    <h3 id="modal-car-name">Car Name</h3>
+                    <p class="price-tag"><span id="modal-car-price">$0</span>/day</p>
+
+                    <form id="booking-form">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone</label>
+                            <input type="tel" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Confirm Booking</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
